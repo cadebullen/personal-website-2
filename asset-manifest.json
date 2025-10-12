@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/personal-website-2/static/css/main.6fa2286e.css",
+    "main.js": "/personal-website-2/static/js/main.6c1a1bc2.js",
+    "index.html": "/personal-website-2/index.html",
+    "main.6fa2286e.css.map": "/personal-website-2/static/css/main.6fa2286e.css.map",
+    "main.6c1a1bc2.js.map": "/personal-website-2/static/js/main.6c1a1bc2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6fa2286e.css",
+    "static/js/main.6c1a1bc2.js"
+  ]
+}
