@@ -6,7 +6,7 @@ function Contact() {
     {
       title: "Email",
       detail: "cadeblewis@gmail.com",
-      link: "mailto:your.cadeblewis@gmail.com",
+      link: "mailto:cadeblewis@gmail.com",
       icon: "📧",
     },
     {
